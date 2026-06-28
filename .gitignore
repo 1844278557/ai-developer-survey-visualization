@@ -1,0 +1,7 @@
+survey_results_public.csv
+*_QA.pdf
+_docx_render_check/
+*.tmp
+*.lock
+__pycache__/
+.ipynb_checkpoints/
